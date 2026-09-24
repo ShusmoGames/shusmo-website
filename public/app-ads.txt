@@ -34,6 +34,7 @@ xandr.com, 13799, RESELLER
 xandr.com, 14082, RESELLER
 zmaticoo.com, 5135655, RESELLER
 
+# Unity
 loopme.com, 11463, RESELLER, 6c8d5f95897a5a3b
 loopme.com, 20775, RESELLER, 6c8d5f95897a5a3b
 loopme.com, 2896, RESELLER, 6c8d5f95897a5a3b
@@ -189,6 +190,7 @@ nativo.com, 5958, RESELLER, 59521ca7cc5e9fee
 nativo.com, 6089, RESELLER, 59521ca7cc5e9fee
 programmaticx.ai, 84448, RESELLER, b42d42eb28400efa
 
+# BidCube (Sep, 24th)
 sabioctv.com, 100156, RESELLER, 96ed93aaa9795702
 bidscube.com, 4000664, DIRECT, 6ecc87a1e0269657
 decenterads.com, 302448, DIRECT
