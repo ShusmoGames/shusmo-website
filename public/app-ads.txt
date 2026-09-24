@@ -188,3 +188,10 @@ insticator.com, cadff748-965f-4393-a76e-a8f902512bad, RESELLER, b3511ffcafb23a32
 nativo.com, 5958, RESELLER, 59521ca7cc5e9fee
 nativo.com, 6089, RESELLER, 59521ca7cc5e9fee
 programmaticx.ai, 84448, RESELLER, b42d42eb28400efa
+
+sabioctv.com, 100156, RESELLER, 96ed93aaa9795702
+bidscube.com, 4000664, DIRECT, 6ecc87a1e0269657
+decenterads.com, 302448, DIRECT
+improvedigital.com, 2850, RESELLER
+bidinfluence.com, 502647, DIRECT
+improvedigital.com, 2418, RESELLER
